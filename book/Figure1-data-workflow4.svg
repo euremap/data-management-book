@@ -1,0 +1,759 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1100 860"
+   font-family="Helvetica Neue, Arial, sans-serif"
+   version="1.1"
+   id="svg53"
+   sodipodi:docname="Figure1-data-workflow4.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview53"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.0139535"
+     inkscape:cx="550.3211"
+     inkscape:cy="430"
+     inkscape:window-width="2048"
+     inkscape:window-height="1083"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg53" />
+  <title
+     id="title1">EUREMAP data management: corrected EMBL data linking (balanced layout)</title>
+  <desc
+     id="desc1">The project BioProject/Study groups only its ENA sequence submissions. BioSamples sits centrally as the sample hub. Non-sequence repositories reference BioSample accessions but are not grouped under the Study. The BioStudies accession aggregates everything, including the umbrella study and additional data files.</desc>
+  <defs
+     id="defs2">
+    <marker
+       id="arrow"
+       markerWidth="10"
+       markerHeight="8"
+       refX="9"
+       refY="4"
+       orient="auto">
+      <path
+         d="M0,0 L10,4 L0,8 z"
+         fill="#555"
+         id="path1" />
+    </marker>
+    <marker
+       id="arrowFaint"
+       markerWidth="10"
+       markerHeight="8"
+       refX="9"
+       refY="4"
+       orient="auto">
+      <path
+         d="M0,0 L10,4 L0,8 z"
+         fill="#999"
+         id="path2" />
+    </marker>
+  </defs>
+  <!-- ===================== Umbrella study ===================== -->
+  <rect
+     x="40"
+     y="20"
+     width="1020"
+     height="56"
+     rx="8"
+     fill="#f5f5f5"
+     stroke="#8a8a8a"
+     stroke-width="1.5"
+     id="rect3" />
+  <text
+     x="550"
+     y="43"
+     text-anchor="middle"
+     font-size="16"
+     font-weight="bold"
+     fill="#333"
+     id="text3">EUREMAP BioProject Umbrella Study</text>
+  <text
+     x="550"
+     y="63"
+     text-anchor="middle"
+     font-size="12"
+     font-style="italic"
+     fill="#666"
+     id="text4">every EUREMAP-based project study registers below this umbrella study (PRJEB…)</text>
+  <!-- ghost sibling studies -->
+  <g
+     opacity="0.38"
+     id="g8">
+    <rect
+       x="70"
+       y="110"
+       width="200"
+       height="52"
+       rx="8"
+       fill="#fafafa"
+       stroke="#aaaaaa"
+       stroke-width="1"
+       id="rect4" />
+    <text
+       x="170"
+       y="132"
+       text-anchor="middle"
+       font-size="11"
+       fill="#777"
+       id="text5">another EUREMAP</text>
+    <text
+       x="170"
+       y="148"
+       text-anchor="middle"
+       font-size="11"
+       fill="#777"
+       id="text6">project study</text>
+    <line
+       x1="170"
+       y1="76"
+       x2="170"
+       y2="106"
+       stroke="#aaa"
+       stroke-width="1.2"
+       marker-end="url(#arrowFaint)"
+       id="line6" />
+    <rect
+       x="830"
+       y="110"
+       width="200"
+       height="52"
+       rx="8"
+       fill="#fafafa"
+       stroke="#aaaaaa"
+       stroke-width="1"
+       id="rect6" />
+    <text
+       x="930"
+       y="132"
+       text-anchor="middle"
+       font-size="11"
+       fill="#777"
+       id="text7">another EUREMAP</text>
+    <text
+       x="930"
+       y="148"
+       text-anchor="middle"
+       font-size="11"
+       fill="#777"
+       id="text8">project study</text>
+    <line
+       x1="930"
+       y1="76"
+       x2="930"
+       y2="106"
+       stroke="#aaa"
+       stroke-width="1.2"
+       marker-end="url(#arrowFaint)"
+       id="line8" />
+  </g>
+  <!-- ===================== Project BioProject/Study ===================== -->
+  <line
+     x1="550"
+     y1="76"
+     x2="550"
+     y2="106"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line9" />
+  <rect
+     x="400"
+     y="110"
+     width="300"
+     height="68"
+     rx="8"
+     fill="#e3f2fd"
+     stroke="#1565c0"
+     stroke-width="2"
+     id="rect9" />
+  <text
+     x="550"
+     y="136"
+     text-anchor="middle"
+     font-size="17"
+     font-weight="bold"
+     fill="#0d47a1"
+     id="text9">Project BioProject / Study</text>
+  <text
+     x="550"
+     y="160"
+     text-anchor="middle"
+     font-size="13"
+     font-style="italic"
+     fill="#33608c"
+     id="text10">(single accession, e.g. PRJEB…)</text>
+  <circle
+     cx="692"
+     cy="116"
+     r="13"
+     fill="#37474f"
+     id="circle10" />
+  <text
+     x="692"
+     y="120"
+     text-anchor="middle"
+     font-size="10.5"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text11">3–4</text>
+  <!-- Study -> ENA (diagonal, left) -->
+  <line
+     x1="430"
+     y1="178"
+     x2="200"
+     y2="246"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line11" />
+  <text
+     x="259.49542"
+     y="187.12386"
+     text-anchor="middle"
+     font-size="11px"
+     fill="#444444"
+     id="text12">groups its ENA submissions</text>
+  <text
+     x="259.49542"
+     y="203.12386"
+     text-anchor="middle"
+     font-size="10.5px"
+     font-style="italic"
+     fill="#666666"
+     id="text13">(INSDC linking only)</text>
+  <!-- Study -> BioSamples (central spine) -->
+  <line
+     x1="550"
+     y1="178"
+     x2="550"
+     y2="246"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line13" />
+  <text
+     x="562"
+     y="202"
+     text-anchor="start"
+     font-size="11"
+     fill="#444"
+     id="text14">sample metadata registered</text>
+  <text
+     x="562"
+     y="218"
+     text-anchor="start"
+     font-size="11"
+     fill="#444"
+     id="text15">under the study</text>
+  <!-- ===================== Row: ENA | BioSamples | Other repositories ===================== -->
+  <!-- ENA -->
+  <rect
+     x="50"
+     y="250"
+     width="280"
+     height="150"
+     rx="10"
+     fill="#fdf3e7"
+     stroke="#ef6c00"
+     stroke-width="2"
+     id="rect15" />
+  <text
+     x="190"
+     y="276"
+     text-anchor="middle"
+     font-size="15"
+     font-weight="bold"
+     fill="#bf360c"
+     id="text16">EMBL-ENA — sequence data</text>
+  <text
+     x="190"
+     y="294"
+     text-anchor="middle"
+     font-size="12"
+     font-style="italic"
+     fill="#c1683c"
+     id="text17">submitted via the Webin Portal</text>
+  <rect
+     x="66"
+     y="306"
+     width="248"
+     height="42"
+     rx="6"
+     fill="#ffffff"
+     stroke="#ffb74d"
+     stroke-width="1.5"
+     id="rect17" />
+  <text
+     x="190"
+     y="324"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text18">Raw reads · assemblies · analyses</text>
+  <text
+     x="190"
+     y="340"
+     text-anchor="middle"
+     font-size="11"
+     fill="#666"
+     id="text19">(ERX… / ERR… / ERZ…)</text>
+  <text
+     x="190"
+     y="372"
+     text-anchor="middle"
+     font-size="11"
+     font-style="italic"
+     fill="#c1683c"
+     id="text20">grouped INSIDE the Study</text>
+  <circle
+     cx="316"
+     cy="256"
+     r="13"
+     fill="#37474f"
+     id="circle20" />
+  <text
+     x="316"
+     y="260"
+     text-anchor="middle"
+     font-size="11"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text21">6</text>
+  <!-- BioSamples -->
+  <rect
+     x="400"
+     y="250"
+     width="300"
+     height="150"
+     rx="10"
+     fill="#eef6ec"
+     stroke="#2e7d32"
+     stroke-width="2"
+     id="rect21" />
+  <text
+     x="550"
+     y="276"
+     text-anchor="middle"
+     font-size="15"
+     font-weight="bold"
+     fill="#1b5e20"
+     id="text22">BioSamples — sample metadata</text>
+  <text
+     x="550"
+     y="294"
+     text-anchor="middle"
+     font-size="12"
+     font-style="italic"
+     fill="#4c8c4a"
+     id="text23">one accession per sample (SAMEA…)</text>
+  <rect
+     x="416"
+     y="306"
+     width="82"
+     height="62"
+     rx="6"
+     fill="#ffffff"
+     stroke="#66bb6a"
+     stroke-width="1.5"
+     id="rect23" />
+  <text
+     x="457"
+     y="332"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text24">DNA</text>
+  <text
+     x="457"
+     y="348"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text25">sample</text>
+  <rect
+     x="509"
+     y="306"
+     width="82"
+     height="62"
+     rx="6"
+     fill="#ffffff"
+     stroke="#66bb6a"
+     stroke-width="1.5"
+     id="rect25" />
+  <text
+     x="550"
+     y="332"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text26">Culture</text>
+  <text
+     x="550"
+     y="348"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text27">sample</text>
+  <rect
+     x="602"
+     y="306"
+     width="82"
+     height="62"
+     rx="6"
+     fill="#ffffff"
+     stroke="#66bb6a"
+     stroke-width="1.5"
+     id="rect27" />
+  <text
+     x="643"
+     y="332"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text28">Other</text>
+  <text
+     x="643"
+     y="348"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text29">samples</text>
+  <text
+     x="550"
+     y="388"
+     text-anchor="middle"
+     font-size="11"
+     font-style="italic"
+     fill="#4c8c4a"
+     id="text30">hub for sample metadata of ALL data types</text>
+  <circle
+     cx="692"
+     cy="256"
+     r="13"
+     fill="#37474f"
+     id="circle30" />
+  <text
+     x="692"
+     y="260"
+     text-anchor="middle"
+     font-size="11"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text31">5</text>
+  <!-- Other repositories -->
+  <rect
+     x="770"
+     y="250"
+     width="280"
+     height="150"
+     rx="10"
+     fill="#fffdf4"
+     stroke="#b8a44a"
+     stroke-width="2"
+     id="rect31" />
+  <text
+     x="910"
+     y="276"
+     text-anchor="middle"
+     font-size="14"
+     font-weight="bold"
+     fill="#8a7414"
+     id="text32">Other repositories — non-sequence</text>
+  <text
+     x="910"
+     y="294"
+     text-anchor="middle"
+     font-size="12"
+     font-style="italic"
+     fill="#a6943f"
+     id="text33">NOT grouped under the BioProject/Study</text>
+  <rect
+     x="786"
+     y="306"
+     width="248"
+     height="34"
+     rx="6"
+     fill="#ffffff"
+     stroke="#d6c67a"
+     stroke-width="1.5"
+     id="rect33" />
+  <text
+     x="910"
+     y="327"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text34">MetaboLights — metabolomics (MTBLS…)</text>
+  <rect
+     x="786"
+     y="344"
+     width="248"
+     height="34"
+     rx="6"
+     fill="#ffffff"
+     stroke="#d6c67a"
+     stroke-width="1.5"
+     id="rect34" />
+  <text
+     x="910"
+     y="365"
+     text-anchor="middle"
+     font-size="12"
+     fill="#333"
+     id="text35">Imaging, assays, other data types …</text>
+  <circle
+     cx="1036"
+     cy="256"
+     r="13"
+     fill="#37474f"
+     id="circle35" />
+  <text
+     x="1036"
+     y="260"
+     text-anchor="middle"
+     font-size="11"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text36">6</text>
+  <!-- ENA -> BioSamples -->
+  <line
+     x1="334"
+     y1="310"
+     x2="396"
+     y2="310"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line36" />
+  <text
+     x="367"
+     y="310"
+     text-anchor="middle"
+     font-size="10.5"
+     font-style="italic"
+     fill="#444"
+     transform="rotate(-90 367 310)"
+     id="text37">reads cite BioSample</text>
+  <!-- Other repos -> BioSamples -->
+  <line
+     x1="766"
+     y1="310"
+     x2="704"
+     y2="310"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line37" />
+  <text
+     x="735"
+     y="310"
+     text-anchor="middle"
+     font-size="10.5"
+     font-style="italic"
+     fill="#444"
+     transform="rotate(-90 735 310)"
+     id="text38">deposits cite BioSample</text>
+  <!-- ===================== Down arrows into BioStudies ===================== -->
+  <!-- ENA -> BioStudies -->
+  <line
+     x1="190"
+     y1="400"
+     x2="190"
+     y2="616"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line38" />
+  <text
+     x="200"
+     y="448"
+     text-anchor="start"
+     font-size="11"
+     fill="#444"
+     id="text39">ENA accessions</text>
+  <text
+     x="200"
+     y="464"
+     text-anchor="start"
+     font-size="11"
+     fill="#444"
+     id="text40">referenced</text>
+  <!-- BioSamples -> BioStudies -->
+  <line
+     x1="550"
+     y1="400"
+     x2="550"
+     y2="616"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line40" />
+  <text
+     x="562"
+     y="505"
+     text-anchor="start"
+     font-size="11"
+     fill="#444"
+     id="text41">BioSample accessions referenced</text>
+  <!-- Other repos -> BioStudies -->
+  <line
+     x1="910"
+     y1="400"
+     x2="910"
+     y2="616"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line41" />
+  <text
+     x="898"
+     y="448"
+     text-anchor="end"
+     font-size="11"
+     fill="#444"
+     id="text42">other repository</text>
+  <text
+     x="898"
+     y="464"
+     text-anchor="end"
+     font-size="11"
+     fill="#444"
+     id="text43">accessions referenced</text>
+  <!-- ===================== Margin lines ===================== -->
+  <!-- Umbrella -> BioStudies (left margin) -->
+  <path
+     d="M40,48 H24 V655 H46"
+     fill="none"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="path43" />
+  <text
+     x="14"
+     y="350"
+     text-anchor="middle"
+     font-size="11"
+     font-style="italic"
+     fill="#444"
+     transform="rotate(-90 14 350)"
+     id="text44">umbrella study referenced</text>
+  <!-- Study -> BioStudies (right margin) -->
+  <path
+     d="m 699.96602,169.63075 h 378.06778 v 485.69271 h -22.0039"
+     fill="none"
+     stroke="#555555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="path44" />
+  <text
+     x="1092"
+     y="400"
+     text-anchor="middle"
+     font-size="11"
+     font-style="italic"
+     fill="#444"
+     transform="rotate(-90 1092 400)"
+     id="text45">BioProject accession referenced</text>
+  <!-- ===================== BioStudies band ===================== -->
+  <rect
+     x="50"
+     y="620"
+     width="1000"
+     height="70"
+     rx="8"
+     fill="#f3e5f5"
+     stroke="#7b1fa2"
+     stroke-width="2"
+     id="rect45" />
+  <text
+     x="550"
+     y="648"
+     text-anchor="middle"
+     font-size="16"
+     font-weight="bold"
+     fill="#4a148c"
+     id="text46">BioStudies accession (S-BSST…)</text>
+  <text
+     x="550"
+     y="672"
+     text-anchor="middle"
+     font-size="12"
+     font-style="italic"
+     fill="#7d4a9e"
+     id="text47">aggregates ALL accessions of the study · created with the BioStudies Submission Tool</text>
+  <circle
+     cx="1022"
+     cy="628"
+     r="13"
+     fill="#37474f"
+     id="circle47" />
+  <text
+     x="1022"
+     y="632"
+     text-anchor="middle"
+     font-size="11"
+     font-weight="bold"
+     fill="#ffffff"
+     id="text48">7</text>
+  <!-- Additional data files -->
+  <rect
+     x="660"
+     y="724"
+     width="260"
+     height="56"
+     rx="8"
+     fill="#faf5fb"
+     stroke="#7b1fa2"
+     stroke-width="1.8"
+     stroke-dasharray="6,4"
+     id="rect48" />
+  <text
+     x="790"
+     y="748"
+     text-anchor="middle"
+     font-size="13"
+     font-weight="bold"
+     fill="#4a148c"
+     id="text49">Additional data files</text>
+  <text
+     x="790"
+     y="768"
+     text-anchor="middle"
+     font-size="11"
+     font-style="italic"
+     fill="#7d4a9e"
+     id="text50">e.g. CSV tables — no domain repository</text>
+  <line
+     x1="790"
+     y1="724"
+     x2="790"
+     y2="694"
+     stroke="#555"
+     stroke-width="1.8"
+     marker-end="url(#arrow)"
+     id="line50" />
+  <!-- ===================== footnotes ===================== -->
+  <metadata
+     id="metadata53">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>EUREMAP data management: corrected EMBL data linking (balanced layout)</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

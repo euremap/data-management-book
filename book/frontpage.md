@@ -27,7 +27,7 @@ repository (e.g. sequence data in EMBL-ENA, metabolomic data in Metabolights,
 etc) and linked to the BioProject Accession and the BioSamples accession. The
 figure below shows this data linking for a sequence based experiment.
 
-```{figure} ./Figure1-data-workflow3.svg
+```{figure} ./Figure1-data-workflow4.svg
 :alt: Data workflow
 
 Figure 1: Data workflow. Note that a a BioProject/Study at EMBL groups only ENA
