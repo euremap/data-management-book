@@ -27,10 +27,12 @@ repository (e.g. sequence data in EMBL-ENA, metabolomic data in Metabolights,
 etc) and linked to the BioProject Accession and the BioSamples accession. The
 figure below shows this data linking for a sequence based experiment.
 
-```{figure} ./Figure1-data-workflow.svg
+```{figure} ./Figure1-data-workflow3.svg
 :alt: Data workflow
 
-Figure 1: Data workflow
+Figure 1: Data workflow. Note that a a BioProject/Study at EMBL groups only ENA
+(INSDC) sequence submissions. Non-sequence deposits reference their BioSample
+accessions; BioStudies references every accession, including the umbrella study.
 ```
 Linking the data this way allows multiple data sets to be linked to a single
 BioSample, and multiple BioSamples and data set types (in different data
